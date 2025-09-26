@@ -1,0 +1,17 @@
+c_v50_d5_1.txt	Custo: 21.447	Tempo: 5.570
+c_v50_d5_1.txt	Custo: 28.408	Tempo: 10.803
+c_v50_d5_1.txt	Custo: 28.408	Tempo: 10.612
+c_v50_d5_2.txt	Custo: 18.455	Tempo: 4.870
+c_v50_d5_2.txt	Custo: 20.659	Tempo: 9.070
+c_v50_d5_2.txt	Custo: 18.455	Tempo: 4.950
+c_v50_d5_3.txt	Custo: 19.610	Tempo: 9.340
+c_v50_d5_3.txt	Custo: 15.473	Tempo: 3.640
+c_v50_d5_3.txt	Custo: 20.306	Tempo: 7.030
+c_v50_d5_4.txt	Custo: 12.162	Tempo: 2.624
+c_v50_d5_4.txt	Custo: 13.473	Tempo: 3.309
+c_v50_d5_4.txt	Custo: 16.944	Tempo: 5.957
+c_v50_d5_5.txt	Custo: 13.043	Tempo: 2.501
+c_v50_d5_5.txt	Custo: 18.343	Tempo: 12.032
+c_v50_d5_5.txt	Custo: 17.946	Tempo: 5.564
+
+

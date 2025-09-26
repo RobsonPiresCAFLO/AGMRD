@@ -1,0 +1,2 @@
+['c_v50_d5_1.txt->Exec:01\\Custo: 12.025\\Tempo exec: 0.983', 'c_v50_d5_1.txt->Exec:02\\Custo: 11.632\\Tempo exec: 0.87', 'c_v50_d5_2.txt->Exec:01\\Custo: 11.946\\Tempo exec: 0.789', 'c_v50_d5_2.txt->Exec:02\\Custo: 11.34\\Tempo exec: 0.767']
+

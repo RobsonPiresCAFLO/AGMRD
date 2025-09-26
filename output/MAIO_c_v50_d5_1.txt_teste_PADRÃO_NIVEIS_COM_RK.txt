@@ -1,0 +1,2 @@
+['c_v50_d5_1.txt\tExec:01\tCusto: 8.5135\tTempo exec: 52.412']
+

@@ -1,0 +1,165 @@
+BACKBONE PADRÃO - POP 200/200
+========================================================================================================================
+INSTÂNCIA: c_v50_d5_1.txt EXECUÇÃO: 1
+========================================================================================================================
+Parâmetros do BRGKA PADRÃO:--->>> Npop=200, geracoes=200, Ne=0.35, Nm=0.35, Nc=0.3, percMut=0.3, prob_He=0.7
+***  ------   ---------------------------------   ----- ***
+***  ------   Algoritmo - Pseudocódigo do BRKGA   ----- ***
+***  ------   ---------------------------------   ----- ***
+PARÂMETROS:
+Tam. População: 200 - Gerações: 200
+Perc. Elites: 0.35
+Perc. Mutantes: 0.35 - Taxa de Mutação de Genes: 0.3
+Perc. Cruzados: 0.3 - Prob. de herança de um elite: 0.7
+
+Melhor custo da População Inicial (Ger: 0): 12.233
+Geração 1 :HOUVE MELHORA! 12.116
+Geração 4 :HOUVE MELHORA! 12.055
+Geração 5 :HOUVE MELHORA! 11.714
+Geração 8 :HOUVE MELHORA! 11.654
+Geração 11 :HOUVE MELHORA! 11.598
+Geração 17 :HOUVE MELHORA! 11.595
+Geração 18 :HOUVE MELHORA! 11.463
+Geração 26 :HOUVE MELHORA! 11.44
+...
+>>> *** MELHOR INDIVÍDUO FINAL *** <<<: 11.31
+Gerações executadas: 200 --> Otimo encontrado? False
+:) - Melhor indviduo Solução: >>> Custo: 11.31 - Diametro: 5 >>> Geração: 54 <<< chaves: [33, 28, 24, 23, 1, 4, 38, 7, 47, 40, 16, 12, 18, 48, 8, 32, 2, 34, 26, 19, 22, 31, 41, 15, 30, 6, 10, 45, 9, 37, 11, 25, 49, 5, 13, 20, 3, 44, 0, 21, 43, 29, 46, 36, 35, 17, 14, 42, 39, 27]
+Tempo de execução: 375.289 segs.
+
+
+
+BACKBONE MELHORADO - POP 200/200
+========================================================================================================================
+INSTÂNCIA: c_v50_d5_1.txt EXECUÇÃO: 1
+========================================================================================================================
+Parâmetros do BRGKA:--->>> Npop=200, geracoes=200, Ne=0.35, Nm=0.35, Nc=0.3, percMut=0.3, prob_He=0.7
+***  ------   ---------------------------------   ----- ***
+***  ------   Algoritmo - Pseudocódigo do BRKGA   ----- ***
+***  ------   ---------------------------------   ----- ***
+PARÂMETROS:
+Tam. População: 200 - Gerações: 200
+Perc. Elites: 0.35
+Perc. Mutantes: 0.35 - Taxa de Mutação de Genes: 0.3
+Perc. Cruzados: 0.3 - Prob. de herança de um elite: 0.7
+
+Melhor custo da População Inicial (Ger: 0): 11.976
+Geração 2 :HOUVE MELHORA! 11.491
+Geração 7 :HOUVE MELHORA! 11.458
+Geração 8 :HOUVE MELHORA! 11.438
+Geração 9 :HOUVE MELHORA! 11.384
+Geração 11 :HOUVE MELHORA! 11.357
+Geração 13 :HOUVE MELHORA! 11.31
+======================================================================================================================== 
+>>> *** MELHOR INDIVÍDUO FINAL *** <<<: 11.31
+Gerações executadas: 200 --> Otimo encontrado? False
+:) - Melhor indviduo Solução: >>> Custo: 11.31 - Diametro: 5 >>> Geração: 13 <<< chaves: [23, 24, 28, 33, 6, 46, 5, 10, 14, 11, 36, 3, 30, 20, 21, 2, 39, 31, 40, 17, 49, 47, 34, 15, 29, 12, 27, 32, 42, 8, 25, 9, 19, 48, 26, 13, 0, 7, 44, 41, 35, 22, 45, 38, 43, 16, 1, 18, 4, 37]
+Tempo de execução: 921.086 segs.
+
+
+BRKGA NÍVEIS PADRÃO- POP 200/200
+========================================================================================================================
+INSTÂNCIA: c_v50_d5_1.txt EXECUÇÃO: 1
+========================================================================================================================
+
+
+
+BRKGA NÍVEIS MELHORADO - POP 200/200
+INSTÂNCIA: c_v50_d5_1.txt EXECUÇÃO: 1
+========================================================================================================================
+Parâmetros do BRGKA:--->>> Npop=200, geracoes=200, Ne=0.4, Nm=0.35, Nc=0.25, percMut=0.3, prob_He=0.7
+***  ------   ---------------------------------   ----- ***
+***  ------   Algoritmo - Pseudocódigo do BRKGA   ----- ***
+***  ------   ---------------------------------   ----- ***
+PARÂMETROS:
+Tam. População: 100 - Gerações: 200
+Perc. Elites: 0.4
+Perc. Mutantes: 0.35 - Taxa de Mutação de Genes: 0.3
+Perc. Cruzados: 0.25 - Prob. de herança de um elite: 0.7
+
+Melhor custo da População Inicial (Ger: 0): 10.3914
+Tempo de execução: 83.497 segs.
+
+
+
+PARÂMETROS COM IRACE
+
+
+
+BRKGA NÍVEIS MELHORADO - POP IRACE
+========================================================================================================================
+c_v50_d5_1.txt	Exec:01	Custo: 8.5721	Tempo exec: 83.497	Tam.: 56 Bytes
+Parâmetros do BRGKA:--->>> Npop=245, geracoes=2319, Ne=0.36, Nm=0.17, Nc=0.2, percMut=0.1, prob_He=0.68
+========================================================================================================================
+
+***  ------   ---------------------------------   ----- ***
+***  ------   Algoritmo - Pseudocódigo do BRKGA   ----- ***
+***  ------   ---------------------------------   ----- ***
+PARÂMETROS:
+Tam. População: 245 - Gerações: 2319
+Perc. Elites: 0.36
+Perc. Mutantes: 0.17 - Taxa de Mutação de Genes: 0.1
+Perc. Cruzados: 0.2 - Prob. de herança de um elite: 0.68
+Tempo de execução: 1470.09 segs.
+
+
+BRKGA NÍVEIS PADRÃO- POP IRACE
+========================================================================================================================
+c_v50_d5_1.txt->Exec:01	Custo: 11.3100	Tempo exec: 375.289
+Parâmetros do BRGKA PADRÃO:--->>> Npop=490, geracoes=2319, Ne=0.36, Nm=0.17, Nc=0.2, percMut=0.1, prob_He=0.68
+***  ------   ---------------------------------   ----- ***
+***  ------   Algoritmo - Pseudocódigo do BRKGA   ----- ***
+***  ------   ---------------------------------   ----- ***
+PARÂMETROS:
+Tam. População: 490 - Gerações: 2319
+Perc. Elites: 0.36
+Perc. Mutantes: 0.17 - Taxa de Mutação de Genes: 0.1
+Perc. Cruzados: 0.2 - Prob. de herança de um elite: 0.68
+
+Melhor custo da População Inicial (Ger: 0): 12.053
+Geração 4 :HOUVE MELHORA! 11.769
+Geração 6 :HOUVE MELHORA! 11.583
+Geração 7 :HOUVE MELHORA! 11.567
+Geração 8 :HOUVE MELHORA! 11.552
+Geração 11 :HOUVE MELHORA! 11.389
+Geração 14 :HOUVE MELHORA! 11.31
+======================================================================================================================== 
+>>> *** MELHOR INDIVÍDUO FINAL *** <<<: 11.31
+Gerações executadas: 2319 --> Otimo encontrado? False
+:) - Melhor indviduo Solução: >>> Custo: 11.31 - Diametro: 5 >>> Geração: 14 <<< chaves: [33, 28, 24, 23, 18, 21, 42, 2, 44, 48, 10, 25, 34, 26, 41, 46, 36, 32, 4, 14, 47, 43, 22, 30, 45, 5, 0, 49, 39, 20, 37, 8, 19, 1, 16, 29, 27, 40, 12, 35, 3, 7, 38, 9, 11, 13, 31, 15, 17, 6]
+Tempo de execução: 6570.29 segs.
+
+
+
+
+BACKBONE PADRÃO - POP IRACE
+========================================================================================================================
+Parâmetros do BRGKA PADRÃO:--->>> Npop=490, geracoes=2319, Ne=0.36, Nm=0.17, Nc=0.2, percMut=0.1, prob_He=0.68
+***  ------   ---------------------------------   ----- ***
+***  ------   Algoritmo - Pseudocódigo do BRKGA   ----- ***
+***  ------   ---------------------------------   ----- ***
+PARÂMETROS:
+Tam. População: 490 - Gerações: 2319
+Perc. Elites: 0.36
+Perc. Mutantes: 0.17 - Taxa de Mutação de Genes: 0.1
+Perc. Cruzados: 0.2 - Prob. de herança de um elite: 0.68
+
+Melhor custo da População Inicial (Ger: 0): 12.053
+Geração 4 :HOUVE MELHORA! 11.769
+Geração 6 :HOUVE MELHORA! 11.583
+Geração 7 :HOUVE MELHORA! 11.567
+Geração 8 :HOUVE MELHORA! 11.552
+Geração 11 :HOUVE MELHORA! 11.389
+Geração 14 :HOUVE MELHORA! 11.31
+======================================================================================================================== 
+>>> *** MELHOR INDIVÍDUO FINAL *** <<<: 11.31
+Gerações executadas: 2319 --> Otimo encontrado? False
+:) - Melhor indviduo Solução: >>> Custo: 11.31 - Diametro: 5 >>> Geração: 14 <<< chaves: [33, 28, 24, 23, 18, 21, 42, 2, 44, 48, 10, 25, 34, 26, 41, 46, 36, 32, 4, 14, 47, 43, 22, 30, 45, 5, 0, 49, 39, 20, 37, 8, 19, 1, 16, 29, 27, 40, 12, 35, 3, 7, 38, 9, 11, 13, 31, 15, 17, 6]
+Tempo de execução: 6570.29 segs.
+
+
+
+BACKBONE MELHORADO - POP IRACE
+ERRO RELATIVO: (ATUAL - ÓTIMO)/ÓTIMO
+
+

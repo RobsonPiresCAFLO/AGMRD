@@ -1,0 +1,5 @@
+c_v50_d5_1.txt	Custo: 21.447	Tempo: 5.570
+c_v50_d5_1.txt	Custo: 28.408	Tempo: 10.803
+c_v50_d5_1.txt	Custo: 28.408	Tempo: 10.612
+
+

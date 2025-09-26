@@ -1,0 +1,5 @@
+'Exec:01\tCusto: 11.6980\tTempo exec: 125.066\tc_v100_d10_5.txt'
+'Exec:02\tCusto: 11.9180\tTempo exec: 126.882\tc_v100_d10_5.txt'
+'Exec:03\tCusto: 11.2003\tTempo exec: 129.504\tc_v100_d10_5.txt'
+'Exec:04\tCusto: 12.2312\tTempo exec: 124.129\tc_v100_d10_5.txt'
+'Exec:05\tCusto: 11.5298\tTempo exec: 122.978\tc_v100_d10_5.txt'

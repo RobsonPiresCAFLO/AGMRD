@@ -1,0 +1,148 @@
+Exec1	custo:	 8,5366	TempoExec:	 54,977	c_v50_d5_1.txt
+Exec2	custo:	 8,5091	TempoExec:	 55,450	c_v50_d5_1.txt
+Exec3	custo:	 8,5091	TempoExec:	 59,084	c_v50_d5_1.txt
+Exec4	custo:	 8,5003	TempoExec:	 62,432	c_v50_d5_1.txt
+Exec5	custo:	 8,5333	TempoExec:	 53,734	c_v50_d5_1.txt
+
+Exec1	custo:	 8,3237	TempoExec:	 53,934	c_v50_d5_2.txt
+Exec2	custo:	 8,3423	TempoExec:	 54,301	c_v50_d5_2.txt
+Exec3	custo:	 8,2842	TempoExec:	 66,079	c_v50_d5_2.txt
+Exec4	custo:	 8,3429	TempoExec:	 66,566	c_v50_d5_2.txt
+Exec5	custo:	 8,3727	TempoExec:	 63,400	c_v50_d5_2.txt
+
+Exec1	custo:	 8,0646	TempoExec:	 56,483	c_v50_d5_3.txt
+Exec2	custo:	 8,0378	TempoExec:	 54,267	c_v50_d5_3.txt
+Exec3	custo:	 8,0331	TempoExec:	 53,900	c_v50_d5_3.txt
+Exec4	custo:	 8,1684	TempoExec:	 55,366	c_v50_d5_3.txt
+Exec5	custo:	 8,0618	TempoExec:	 53,767	c_v50_d5_3.txt
+
+Exec1	custo:	 7,2039	TempoExec:	 55,267	c_v50_d5_4.txt
+Exec2	custo:	 7,2039	TempoExec:	 57,016	c_v50_d5_4.txt
+Exec3	custo:	 7,2243	TempoExec:	 54,386	c_v50_d5_4.txt
+Exec4	custo:	 7,2128	TempoExec:	 54,880	c_v50_d5_4.txt
+Exec5	custo:	 7,2243	TempoExec:	 54,052	c_v50_d5_4.txt
+
+Exec1	custo:	 7,9172	TempoExec:	 52,782	c_v50_d5_5.txt
+Exec2	custo:	 7,8786	TempoExec:	 54,177	c_v50_d5_5.txt
+Exec3	custo:	 7,8873	TempoExec:	 54,785	c_v50_d5_5.txt
+Exec4	custo:	 7,9210	TempoExec:	 53,836	c_v50_d5_5.txt
+Exec5	custo:	 7,8736	TempoExec:	 53,814	c_v50_d5_5.txt
+
+Exec1	custo:	 8,9280	TempoExec:	 84,908	c_v70_d7_1.txt
+Exec2	custo:	 8,4155	TempoExec:	 84,343	c_v70_d7_1.txt
+Exec3	custo:	 8,4815	TempoExec:	 85,170	c_v70_d7_1.txt
+Exec4	custo:	 8,6317	TempoExec:	 89,563	c_v70_d7_1.txt
+Exec5	custo:	 8,5064	TempoExec:	 85,999	c_v70_d7_1.txt
+
+Exec1	custo:	 8,5822	TempoExec:	 84,653	c_v70_d7_2.txt
+Exec2	custo:	 8,6045	TempoExec:	 85,916	c_v70_d7_2.txt
+Exec3	custo:	 8,4882	TempoExec:	 85,193	c_v70_d7_2.txt
+Exec4	custo:	 8,5356	TempoExec:	 84,410	c_v70_d7_2.txt
+Exec5	custo:	 8,3119	TempoExec:	 85,165	c_v70_d7_2.txt
+
+Exec1	custo:	 7,9620	TempoExec:	 86,362	c_v70_d7_3.txt
+Exec2	custo:	 7,8662	TempoExec:	 85,005	c_v70_d7_3.txt
+Exec3	custo:	 8,0986	TempoExec:	 84,430	c_v70_d7_3.txt
+Exec4	custo:	 7,9663	TempoExec:	 85,249	c_v70_d7_3.txt
+Exec5	custo:	 7,8731	TempoExec:	 85,368	c_v70_d7_3.txt
+
+Exec1	custo:	 9,0771	TempoExec:	 84,992	c_v70_d7_4.txt
+Exec2	custo:	 8,7365	TempoExec:	 86,236	c_v70_d7_4.txt
+Exec3	custo:	 8,5181	TempoExec:	 85,707	c_v70_d7_4.txt
+Exec4	custo:	 8,5436	TempoExec:	 84,501	c_v70_d7_4.txt
+Exec5	custo:	 8,6568	TempoExec:	 85,895	c_v70_d7_4.txt
+
+Exec1	custo:	 8,4584	TempoExec:	 83,987	c_v70_d7_5.txt
+Exec2	custo:	 8,4818	TempoExec:	 85,508	c_v70_d7_5.txt
+Exec3	custo:	 8,3437	TempoExec:	 86,183	c_v70_d7_5.txt
+Exec4	custo:	 8,2457	TempoExec:	 86,156	c_v70_d7_5.txt
+Exec5	custo:	 8,0855	TempoExec:	 85,502	c_v70_d7_5.txt
+
+Exec1	custo:	 10,8856	TempoExec:	 125,750	c_v100_d10_1.txt
+Exec2	custo:	 10,5785	TempoExec:	 121,576	c_v100_d10_1.txt
+Exec3	custo:	 11,8123	TempoExec:	 123,036	c_v100_d10_1.txt
+Exec4	custo:	 11,2204	TempoExec:	 123,507	c_v100_d10_1.txt
+Exec5	custo:	 11,5366	TempoExec:	 126,719	c_v100_d10_1.txt
+
+Exec1	custo:	 10,9333	TempoExec:	 126,070	c_v100_d10_2.txt
+Exec2	custo:	 11,1767	TempoExec:	 122,393	c_v100_d10_2.txt
+Exec3	custo:	 10,2403	TempoExec:	 124,861	c_v100_d10_2.txt
+Exec4	custo:	 11,3615	TempoExec:	 123,845	c_v100_d10_2.txt
+Exec5	custo:	 10,7449	TempoExec:	 124,978	c_v100_d10_2.txt
+
+Exec1	custo:	 11,5071	TempoExec:	 125,299	c_v100_d10_3.txt
+Exec2	custo:	 10,7083	TempoExec:	 123,630	c_v100_d10_3.txt
+Exec3	custo:	 10,8147	TempoExec:	 124,863	c_v100_d10_3.txt
+Exec4	custo:	 11,1342	TempoExec:	 124,369	c_v100_d10_3.txt
+Exec5	custo:	 11,2716	TempoExec:	 124,805	c_v100_d10_3.txt
+
+Exec1	custo:	 11,7558	TempoExec:	 124,331	c_v100_d10_4.txt
+Exec2	custo:	 11,6719	TempoExec:	 125,659	c_v100_d10_4.txt
+Exec3	custo:	 11,3844	TempoExec:	 125,060	c_v100_d10_4.txt
+Exec4	custo:	 11,1524	TempoExec:	 123,546	c_v100_d10_4.txt
+Exec5	custo:	 12,2571	TempoExec:	 123,605	c_v100_d10_4.txt
+
+Exec1	custo:	 11,6980	TempoExec:	 125,066	c_v100_d10_5.txt
+Exec2	custo:	 11,9180	TempoExec:	 126,882	c_v100_d10_5.txt
+Exec3	custo:	 11,2003	TempoExec:	 129,504	c_v100_d10_5.txt
+Exec4	custo:	 12,2312	TempoExec:	 124,129	c_v100_d10_5.txt
+Exec5	custo:	 11,5298	TempoExec:	 122,978	c_v100_d10_5.txt
+Exec1	custo:	 21,5311	TempoExec:	 541,764	c_v250_d15_1.txt
+Exec2	custo:	 21,5859	TempoExec:	 618,040	c_v250_d15_1.txt
+Exec3	custo:	 21,7254	TempoExec:	 657,610	c_v250_d15_1.txt
+Exec4	custo:	 20,8819	TempoExec:	 614,524	c_v250_d15_1.txt
+Exec5	custo:	 21,3961	TempoExec:	 651,522	c_v250_d15_1.txt
+
+Exec1	custo:	 23,8240	TempoExec:	 628,443	c_v250_d15_2.txt
+Exec2	custo:	 23,4909	TempoExec:	 629,378	c_v250_d15_2.txt
+Exec3	custo:	 21,3987	TempoExec:	 633,872	c_v250_d15_2.txt
+Exec4	custo:	 22,6746	TempoExec:	 651,236	c_v250_d15_2.txt
+Exec5	custo:	 21,8441	TempoExec:	 550,896	c_v250_d15_2.txt
+
+Exec1	custo:	 22,2432	TempoExec:	 541,689	c_v250_d15_3.txt
+Exec2	custo:	 21,5399	TempoExec:	 516,375	c_v250_d15_3.txt
+Exec3	custo:	 20,8163	TempoExec:	 504,009	c_v250_d15_3.txt
+Exec4	custo:	 22,0474	TempoExec:	 544,522	c_v250_d15_3.txt
+Exec5	custo:	 21,7630	TempoExec:	 521,043	c_v250_d15_3.txt
+
+Exec1	custo:	 23,7337	TempoExec:	 525,294	c_v250_d15_4.txt
+Exec2	custo:	 22,6867	TempoExec:	 532,275	c_v250_d15_4.txt
+Exec3	custo:	 23,3145	TempoExec:	 543,606	c_v250_d15_4.txt
+Exec4	custo:	 23,1479	TempoExec:	 553,329	c_v250_d15_4.txt
+Exec5	custo:	 22,8934	TempoExec:	 531,771	c_v250_d15_4.txt
+
+Exec1	custo:	 22,3466	TempoExec:	 514,279	c_v250_d15_5.txt
+Exec2	custo:	 22,7638	TempoExec:	 540,354	c_v250_d15_5.txt
+Exec3	custo:	 23,0504	TempoExec:	 495,469	c_v250_d15_5.txt
+Exec4	custo:	 21,4305	TempoExec:	 474,607	c_v250_d15_5.txt
+Exec5	custo:	 22,3418	TempoExec:	 532,530	c_v250_d15_5.txt
+
+Exec1	custo:	 39,3449	TempoExec:	 1477,171	c_v500_d20_1.txt
+Exec2	custo:	 37,9914	TempoExec:	 1631,384	c_v500_d20_1.txt
+Exec3	custo:	 38,3369	TempoExec:	 1426,072	c_v500_d20_1.txt
+Exec4	custo:	 37,8175	TempoExec:	 1474,540	c_v500_d20_1.txt
+Exec5	custo:	 37,5909	TempoExec:	 1737,643	c_v500_d20_1.txt
+
+Exec1	custo:	 39,5592	TempoExec:	 1729,193	c_v500_d20_2.txt
+Exec2	custo:	 38,4586	TempoExec:	 2797,289	c_v500_d20_2.txt
+Exec3	custo:	 37,9425	TempoExec:	 2760,097	c_v500_d20_2.txt
+Exec4	custo:	 37,6149	TempoExec:	 1955,744	c_v500_d20_2.txt
+Exec5	custo:	 38,3234	TempoExec:	 1630,510	c_v500_d20_2.txt
+
+Exec1	custo:	 40,1355	TempoExec:	 1418,846	c_v500_d20_3.txt
+Exec2	custo:	 38,7936	TempoExec:	 1419,058	c_v500_d20_3.txt
+Exec3	custo:	 38,3893	TempoExec:	 1420,643	c_v500_d20_3.txt
+Exec4	custo:	 37,8698	TempoExec:	 1447,031	c_v500_d20_3.txt
+Exec5	custo:	 39,3356	TempoExec:	 1441,515	c_v500_d20_3.txt
+
+Exec1	custo:	 39,6624	TempoExec:	 1416,565	c_v500_d20_4.txt
+Exec2	custo:	 38,1989	TempoExec:	 1427,775	c_v500_d20_4.txt
+Exec3	custo:	 37,6762	TempoExec:	 1436,757	c_v500_d20_4.txt
+Exec4	custo:	 38,6928	TempoExec:	 1419,100	c_v500_d20_4.txt
+Exec5	custo:	 40,5312	TempoExec:	 1436,085	c_v500_d20_4.txt
+
+Exec1	custo:	 39,0498	TempoExec:	 1414,379	c_v500_d20_5.txt
+Exec2	custo:	 36,9147	TempoExec:	 1420,866	c_v500_d20_5.txt
+Exec3	custo:	 40,1281	TempoExec:	 1443,848	c_v500_d20_5.txt
+Exec4	custo:	 40,8232	TempoExec:	 1422,788	c_v500_d20_5.txt
+Exec5	custo:	 38,2775	TempoExec:	 1438,950	c_v500_d20_5.txt

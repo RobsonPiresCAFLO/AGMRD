@@ -1,0 +1,7 @@
+c_v50_d5_1.txt	Custo: 8.5366	Custo após ILS: 8.0991	Tempo exec: 0.031
+c_v50_d5_1.txt	Custo: 8.5091	Custo após ILS: 7.9932	Tempo exec: 0.044
+c_v50_d5_1.txt	Custo: 8.5091	Custo após ILS: 7.9839	Tempo exec: 0.058
+c_v50_d5_1.txt	Custo: 8.5003	Custo após ILS: 8.0153	Tempo exec: 0.043
+c_v50_d5_1.txt	Custo: 8.4998	Custo após ILS: 8.1442	Tempo exec: 0.045
+
+

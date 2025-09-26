@@ -1,0 +1,149 @@
+c_v50_d5_1	Exec.0	Custo_antes:	8,5366	Custo:	8,24496 	D = 5	TempoExec:	0,0728
+c_v50_d5_1	Exec.1	Custo_antes:	8,5091	Custo:	8,12197 	D = 5	TempoExec:	0,0804
+c_v50_d5_1	Exec.2	Custo_antes:	8,5091	Custo:	8,04712 	D = 5	TempoExec:	0,0836
+c_v50_d5_1	Exec.3	Custo_antes:	8,5003	Custo:	8,16828 	D = 5	TempoExec:	0,0638
+c_v50_d5_1	Exec.4	Custo_antes:	8,5333	Custo:	8,30402 	D = 5	TempoExec:	0,0673
+
+c_v50_d5_2	Exec.0	Custo_antes:	8,3237	Custo:	7,94657 	D = 5	TempoExec:	0,0756
+c_v50_d5_2	Exec.1	Custo_antes:	8,3423	Custo:	8,03816 	D = 5	TempoExec:	0,0683
+c_v50_d5_2	Exec.2	Custo_antes:	8,2842	Custo:	7,85623 	D = 5	TempoExec:	0,0428
+c_v50_d5_2	Exec.3	Custo_antes:	8,3429	Custo:	8,30943 	D = 5	TempoExec:	0,0309
+c_v50_d5_2	Exec.4	Custo_antes:	8,3727	Custo:	8,06608 	D = 5	TempoExec:	0,0328
+
+c_v50_d5_3	Exec.0	Custo_antes:	8,0646	Custo:	7,81020 	D = 5	TempoExec:	0,0653
+c_v50_d5_3	Exec.1	Custo_antes:	8,0378	Custo:	7,62402 	D = 5	TempoExec:	0,0876
+c_v50_d5_3	Exec.2	Custo_antes:	8,0331	Custo:	7,72313 	D = 5	TempoExec:	0,0611
+c_v50_d5_3	Exec.3	Custo_antes:	8,1684	Custo:	7,85518 	D = 5	TempoExec:	0,0696
+c_v50_d5_3	Exec.4	Custo_antes:	8,0618	Custo:	7,81698 	D = 5	TempoExec:	0,0686
+
+c_v50_d5_4	Exec.0	Custo_antes:	7,2039	Custo:	6,87691 	D = 5	TempoExec:	0,1171
+c_v50_d5_4	Exec.1	Custo_antes:	7,2039	Custo:	6,94588 	D = 5	TempoExec:	0,0625
+c_v50_d5_4	Exec.2	Custo_antes:	7,2243	Custo:	6,89819 	D = 5	TempoExec:	0,0680
+c_v50_d5_4	Exec.3	Custo_antes:	7,2128	Custo:	6,94017 	D = 5	TempoExec:	0,0469
+c_v50_d5_4	Exec.4	Custo_antes:	7,2243	Custo:	6,90119 	D = 5	TempoExec:	0,0859
+
+c_v50_d5_5	Exec.0	Custo_antes:	7,9172	Custo:	7,56186 	D = 5	TempoExec:	0,0965
+c_v50_d5_5	Exec.1	Custo_antes:	7,8786	Custo:	7,71651 	D = 5	TempoExec:	0,0522
+c_v50_d5_5	Exec.2	Custo_antes:	7,8873	Custo:	7,67324 	D = 5	TempoExec:	0,0625
+c_v50_d5_5	Exec.3	Custo_antes:	7,921	Custo:	7,52630 	D = 5	TempoExec:	0,0819
+c_v50_d5_5	Exec.4	Custo_antes:	7,8736	Custo:	7,53757 	D = 5	TempoExec:	0,0489
+
+c_v70_d7_1	Exec.0	Custo_antes:	8,928	Custo:	8,42788 	D = 7	TempoExec:	0,1132
+c_v70_d7_1	Exec.1	Custo_antes:	8,4155	Custo:	8,05521 	D = 7	TempoExec:	0,0785
+c_v70_d7_1	Exec.2	Custo_antes:	8,4815	Custo:	7,94475 	D = 7	TempoExec:	0,0878
+c_v70_d7_1	Exec.3	Custo_antes:	8,6317	Custo:	8,27160 	D = 7	TempoExec:	0,1003
+c_v70_d7_1	Exec.4	Custo_antes:	8,5064	Custo:	7,87263 	D = 7	TempoExec:	0,0682
+
+c_v70_d7_2	Exec.0	Custo_antes:	8,5822	Custo:	8,17366 	D = 7	TempoExec:	0,0854
+c_v70_d7_2	Exec.1	Custo_antes:	8,6045	Custo:	8,22900 	D = 7	TempoExec:	0,0625
+c_v70_d7_2	Exec.2	Custo_antes:	8,4882	Custo:	8,20386 	D = 7	TempoExec:	0,1308
+c_v70_d7_2	Exec.3	Custo_antes:	8,5356	Custo:	8,22119 	D = 7	TempoExec:	0,0702
+c_v70_d7_2	Exec.4	Custo_antes:	8,3119	Custo:	8,02809 	D = 7	TempoExec:	0,2545
+
+c_v70_d7_3	Exec.0	Custo_antes:	7,962	Custo:	7,59606 	D = 7	TempoExec:	0,0822
+c_v70_d7_3	Exec.1	Custo_antes:	7,8662	Custo:	7,71266 	D = 7	TempoExec:	0,0797
+c_v70_d7_3	Exec.2	Custo_antes:	8,0986	Custo:	7,56001 	D = 7	TempoExec:	0,0886
+c_v70_d7_3	Exec.3	Custo_antes:	7,9663	Custo:	7,68095 	D = 7	TempoExec:	0,0644
+c_v70_d7_3	Exec.4	Custo_antes:	7,8731	Custo:	7,37433 	D = 7	TempoExec:	0,0859
+
+c_v70_d7_4	Exec.0	Custo_antes:	9,0771	Custo:	8,70062 	D = 7	TempoExec:	0,1043
+c_v70_d7_4	Exec.1	Custo_antes:	8,7365	Custo:	8,45221 	D = 7	TempoExec:	0,0960
+c_v70_d7_4	Exec.2	Custo_antes:	8,5181	Custo:	8,24631 	D = 7	TempoExec:	0,1000
+c_v70_d7_4	Exec.3	Custo_antes:	8,5436	Custo:	8,37395 	D = 7	TempoExec:	0,0627
+c_v70_d7_4	Exec.4	Custo_antes:	8,6568	Custo:	8,26685 	D = 7	TempoExec:	0,0832
+
+c_v70_d7_5	Exec.0	Custo_antes:	8,4584	Custo:	8,27742 	D = 7	TempoExec:	0,0869
+c_v70_d7_5	Exec.1	Custo_antes:	8,4818	Custo:	8,01263 	D = 7	TempoExec:	0,0854
+c_v70_d7_5	Exec.2	Custo_antes:	8,3437	Custo:	8,24403 	D = 7	TempoExec:	0,0674
+c_v70_d7_5	Exec.3	Custo_antes:	8,2457	Custo:	7,90577 	D = 7	TempoExec:	0,0782
+c_v70_d7_5	Exec.4	Custo_antes:	8,0855	Custo:	8,00708 	D = 7	TempoExec:	0,0715
+
+c_v100_d10_1	Exec.0	Custo_antes:	10,8856	Custo:	9,84274 	D = 10	TempoExec:	0,1503
+c_v100_d10_1	Exec.1	Custo_antes:	10,5785	Custo:	9,91338 	D = 10	TempoExec:	0,1784
+c_v100_d10_1	Exec.2	Custo_antes:	11,8123	Custo:	10,96350 	D = 10	TempoExec:	0,1859
+c_v100_d10_1	Exec.3	Custo_antes:	11,2204	Custo:	10,39449 	D = 10	TempoExec:	0,1994
+c_v100_d10_1	Exec.4	Custo_antes:	11,5366	Custo:	10,17597 	D = 10	TempoExec:	0,1840
+
+c_v100_d10_2	Exec.0	Custo_antes:	10,9333	Custo:	10,16495 	D = 10	TempoExec:	0,2169
+c_v100_d10_2	Exec.1	Custo_antes:	11,1767	Custo:	10,33005 	D = 10	TempoExec:	0,2001
+c_v100_d10_2	Exec.2	Custo_antes:	10,2403	Custo:	9,52706 	D = 10	TempoExec:	0,2571
+c_v100_d10_2	Exec.3	Custo_antes:	11,3615	Custo:	10,66014 	D = 10	TempoExec:	0,2008
+c_v100_d10_2	Exec.4	Custo_antes:	10,7449	Custo:	10,00322 	D = 10	TempoExec:	0,1818
+
+c_v100_d10_3	Exec.0	Custo_antes:	11,5071	Custo:	10,10865 	D = 10	TempoExec:	0,1796
+c_v100_d10_3	Exec.1	Custo_antes:	10,7083	Custo:	9,81522 	D = 10	TempoExec:	0,1858
+c_v100_d10_3	Exec.2	Custo_antes:	10,8147	Custo:	9,88791 	D = 10	TempoExec:	0,2008
+c_v100_d10_3	Exec.3	Custo_antes:	11,1342	Custo:	10,30775 	D = 10	TempoExec:	0,1943
+c_v100_d10_3	Exec.4	Custo_antes:	11,2716	Custo:	10,53030 	D = 10	TempoExec:	0,1852
+
+c_v100_d10_4	Exec.0	Custo_antes:	11,7558	Custo:	10,42864 	D = 10	TempoExec:	0,1939
+c_v100_d10_4	Exec.1	Custo_antes:	11,6719	Custo:	10,88069 	D = 10	TempoExec:	0,1870
+c_v100_d10_4	Exec.2	Custo_antes:	11,3844	Custo:	10,34470 	D = 10	TempoExec:	0,2571
+c_v100_d10_4	Exec.3	Custo_antes:	11,1524	Custo:	10,18816 	D = 10	TempoExec:	0,1266
+c_v100_d10_4	Exec.4	Custo_antes:	12,2571	Custo:	10,96742 	D = 10	TempoExec:	0,2150
+
+c_v100_d10_5	Exec.0	Custo_antes:	11,698	Custo:	10,77604 	D = 10	TempoExec:	0,1544
+c_v100_d10_5	Exec.1	Custo_antes:	11,918	Custo:	11,15128 	D = 10	TempoExec:	0,1976
+c_v100_d10_5	Exec.2	Custo_antes:	11,2003	Custo:	10,54134 	D = 10	TempoExec:	0,1978
+c_v100_d10_5	Exec.3	Custo_antes:	12,2312	Custo:	11,12324 	D = 10	TempoExec:	0,2161
+c_v100_d10_5	Exec.4	Custo_antes:	11,5298	Custo:	10,51468 	D = 10	TempoExec:	0,1857
+
+c_v250_d15_1	Exec.0	Custo_antes:	21,5311	Custo:	18,93382 	D = 15	TempoExec:	2,3164
+c_v250_d15_1	Exec.1	Custo_antes:	21,5859	Custo:	18,50756 	D = 15	TempoExec:	1,8665
+c_v250_d15_1	Exec.2	Custo_antes:	21,7254	Custo:	19,40321 	D = 15	TempoExec:	2,0523
+c_v250_d15_1	Exec.3	Custo_antes:	20,8819	Custo:	18,66615 	D = 15	TempoExec:	1,9370
+c_v250_d15_1	Exec.4	Custo_antes:	21,3961	Custo:	19,15057 	D = 15	TempoExec:	2,6316
+
+c_v250_d15_2	Exec.0	Custo_antes:	23,824	Custo:	20,24047 	D = 15	TempoExec:	2,4833
+c_v250_d15_2	Exec.1	Custo_antes:	23,4909	Custo:	20,56318 	D = 15	TempoExec:	2,3499
+c_v250_d15_2	Exec.2	Custo_antes:	21,3987	Custo:	19,40960 	D = 15	TempoExec:	2,4536
+c_v250_d15_2	Exec.3	Custo_antes:	22,6746	Custo:	19,98847 	D = 15	TempoExec:	2,3800
+c_v250_d15_2	Exec.4	Custo_antes:	21,8441	Custo:	18,98375 	D = 15	TempoExec:	2,6860
+
+c_v250_d15_3	Exec.0	Custo_antes:	22,2432	Custo:	19,52534 	D = 15	TempoExec:	2,3494
+c_v250_d15_3	Exec.1	Custo_antes:	21,5399	Custo:	18,42660 	D = 15	TempoExec:	2,4666
+c_v250_d15_3	Exec.2	Custo_antes:	20,8163	Custo:	18,71270 	D = 15	TempoExec:	2,3756
+c_v250_d15_3	Exec.3	Custo_antes:	22,0474	Custo:	19,16140 	D = 15	TempoExec:	2,4943
+c_v250_d15_3	Exec.4	Custo_antes:	21,763	Custo:	19,36145 	D = 15	TempoExec:	2,7022
+
+c_v250_d15_4	Exec.0	Custo_antes:	23,7337	Custo:	21,17445 	D = 15	TempoExec:	2,0468
+c_v250_d15_4	Exec.1	Custo_antes:	22,6867	Custo:	19,78488 	D = 15	TempoExec:	2,1983
+c_v250_d15_4	Exec.2	Custo_antes:	23,3145	Custo:	19,98772 	D = 15	TempoExec:	2,1484
+c_v250_d15_4	Exec.3	Custo_antes:	23,1479	Custo:	19,96878 	D = 15	TempoExec:	2,2333
+c_v250_d15_4	Exec.4	Custo_antes:	22,8934	Custo:	20,79832 	D = 15	TempoExec:	1,9017
+
+c_v250_d15_5	Exec.0	Custo_antes:	22,3466	Custo:	20,31355 	D = 15	TempoExec:	2,5184
+c_v250_d15_5	Exec.1	Custo_antes:	22,7638	Custo:	20,45413 	D = 15	TempoExec:	2,3527
+c_v250_d15_5	Exec.2	Custo_antes:	23,0504	Custo:	19,49406 	D = 15	TempoExec:	2,0959
+c_v250_d15_5	Exec.3	Custo_antes:	21,4305	Custo:	19,42731 	D = 15	TempoExec:	2,2500
+c_v250_d15_5	Exec.4	Custo_antes:	22,3418	Custo:	19,75731 	D = 15	TempoExec:	1,9333
+
+c_v500_d20_1	Exec.0	Custo_antes:	39,3449	Custo:	33,27531 	D = 20	TempoExec:	16,6998
+c_v500_d20_1	Exec.1	Custo_antes:	37,9914	Custo:	32,57800 	D = 20	TempoExec:	15,9835
+c_v500_d20_1	Exec.2	Custo_antes:	38,3369	Custo:	32,03315 	D = 20	TempoExec:	16,7879
+c_v500_d20_1	Exec.3	Custo_antes:	37,8175	Custo:	32,48453 	D = 20	TempoExec:	16,9471
+c_v500_d20_1	Exec.4	Custo_antes:	37,5909	Custo:	32,60857 	D = 20	TempoExec:	18,6983
+
+c_v500_d20_2	Exec.0	Custo_antes:	39,5592	Custo:	33,09786 	D = 20	TempoExec:	17,0900
+c_v500_d20_2	Exec.1	Custo_antes:	38,4586	Custo:	32,71878 	D = 20	TempoExec:	16,8467
+c_v500_d20_2	Exec.2	Custo_antes:	37,9425	Custo:	31,34512 	D = 20	TempoExec:	16,9281
+c_v500_d20_2	Exec.3	Custo_antes:	37,6149	Custo:	32,11075 	D = 20	TempoExec:	18,1853
+c_v500_d20_2	Exec.4	Custo_antes:	38,3234	Custo:	32,45045 	D = 20	TempoExec:	16,3461
+
+c_v500_d20_3	Exec.0	Custo_antes:	40,1355	Custo:	33,14724 	D = 20	TempoExec:	16,1821
+c_v500_d20_3	Exec.1	Custo_antes:	38,7936	Custo:	32,98992 	D = 20	TempoExec:	17,4305
+c_v500_d20_3	Exec.2	Custo_antes:	38,3893	Custo:	33,61037 	D = 20	TempoExec:	17,2670
+c_v500_d20_3	Exec.3	Custo_antes:	37,8698	Custo:	31,71658 	D = 20	TempoExec:	18,4162
+c_v500_d20_3	Exec.4	Custo_antes:	39,3356	Custo:	33,03249 	D = 20	TempoExec:	17,9652
+
+c_v500_d20_4	Exec.0	Custo_antes:	39,6624	Custo:	32,70916 	D = 20	TempoExec:	19,2500
+c_v500_d20_4	Exec.1	Custo_antes:	38,1989	Custo:	33,30262 	D = 20	TempoExec:	16,3001
+c_v500_d20_4	Exec.2	Custo_antes:	37,6762	Custo:	32,42119 	D = 20	TempoExec:	18,4166
+c_v500_d20_4	Exec.3	Custo_antes:	38,6928	Custo:	32,48048 	D = 20	TempoExec:	18,8018
+c_v500_d20_4	Exec.4	Custo_antes:	40,5312	Custo:	34,02821 	D = 20	TempoExec:	17,5668
+
+c_v500_d20_5	Exec.0	Custo_antes:	39,0498	Custo:	33,78198 	D = 20	TempoExec:	16,7441
+c_v500_d20_5	Exec.1	Custo_antes:	36,9147	Custo:	31,81814 	D = 20	TempoExec:	16,8501
+c_v500_d20_5	Exec.2	Custo_antes:	40,1281	Custo:	34,41199 	D = 20	TempoExec:	18,4683
+c_v500_d20_5	Exec.3	Custo_antes:	40,8232	Custo:	34,48291 	D = 20	TempoExec:	17,7484
+c_v500_d20_5	Exec.4	Custo_antes:	38,2775	Custo:	31,45353 	D = 20	TempoExec:	16,5500
